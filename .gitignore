@@ -1,0 +1,17 @@
+# Angular
+node_modules/
+dist/
+.angular/
+
+# .NET
+bin/
+obj/
+
+# VS / OS
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log

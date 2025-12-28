@@ -1,0 +1,46 @@
+<app-navbar></app-navbar>
+
+<div class="signup-container">
+  <div class="signup-card">
+    <h2>Signup</h2>
+
+    <div class="row">
+      <input type="text"
+             placeholder="Display Name"
+             [(ngModel)]="model.displayName" />
+
+      <input type="date"
+             placeholder="Date Of Birth"
+             [(ngModel)]="model.dateOfBirth" />
+    </div>
+
+    <div class="row">
+      <input type="email"
+             placeholder="Email"
+             [(ngModel)]="model.email" />
+
+      <input type="password"
+             placeholder="Password"
+             [(ngModel)]="model.password" />
+    </div>
+
+    <div class="row">
+      <input type="password"
+             placeholder="Confirm Password"
+             [(ngModel)]="model.confirmPassword" />
+    </div>
+
+    <button class="signup-btn"
+            [disabled]="!isFormValid()"
+            (click)="signup()">
+      Sign Up
+    </button>
+
+    <button class="reset-btn" (click)="resetForm()">Reset</button>
+
+    <p class="login-link">
+      Already a Member?
+      <span (click)="goToLogin()">Login</span>
+    </p>
+  </div>
+</div>

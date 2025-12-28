@@ -1,0 +1,7 @@
+.hero {
+  height: 300px;
+  text-align: center;
+  padding-top: 80px;
+  background: linear-gradient(135deg, #101828, #1e293b);
+  color: white;
+}
